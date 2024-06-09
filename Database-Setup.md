@@ -1,5 +1,3 @@
-# Database Setup
-
 For all data, Cassandra has been setup.
 
 # Table Creation code
